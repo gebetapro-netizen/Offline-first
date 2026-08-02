@@ -1,0 +1,17 @@
+name = "tinybase-sync-server"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# The binding name here must match the string passed to
+# getWsServerDurableObjectFetch in src/index.ts.
+[[durable_objects.bindings]]
+name = "TINYBASE_SYNC_SERVER"
+class_name = "TinyBaseSyncServer"
+
+# SQLite-backed storage is required for createDurableObjectSqlStoragePersister
+# (this.ctx.storage.sql). Declaring it via new_sqlite_classes (rather than the
+# legacy new_classes) is what gives the Durable Object its SQL storage layer.
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["TinyBaseSyncServer"]

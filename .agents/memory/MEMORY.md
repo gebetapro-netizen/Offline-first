@@ -1,0 +1,2 @@
+- [Offline dashboard security](offline-dashboard-security.md) — sync rooms must be JWT-authenticated and server-prefixed by verified organization
+- [Offline dashboard queue](offline-dashboard-queue.md) — TinyBase idle is not row acknowledgment; retain mutation versions and tombstones locally
