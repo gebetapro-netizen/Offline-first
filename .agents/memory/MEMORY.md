@@ -1,2 +1,3 @@
 - [Offline dashboard security](offline-dashboard-security.md) — sync rooms must be JWT-authenticated and server-prefixed by verified organization
 - [Offline dashboard queue](offline-dashboard-queue.md) — TinyBase idle is not row acknowledgment; retain mutation versions and tombstones locally
+- [Offline dashboard dependencies](offline-dashboard-dependencies.md) — keep security overrides targeted and revalidate Expo, Next, and Worker builds after upgrades

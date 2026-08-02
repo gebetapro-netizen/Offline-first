@@ -12,8 +12,8 @@
     "tinybase": "6.7.5"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "4.20260702.1",
+    "@cloudflare/workers-types": "5.20260730.1",
     "typescript": "5.9.3",
-    "wrangler": "3.114.17"
+    "wrangler": "4.118.0"
   }
 }
